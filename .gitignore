@@ -1,0 +1,13 @@
+*.exe
+*.dll
+*.log
+*.ini
+*.zip
+*.reg
+*.lnk
+*.xml
+*.wav
+*.png
+*.ttf
+bin/
+obj/
